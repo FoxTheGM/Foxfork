@@ -1164,7 +1164,7 @@
           "rebound": "Damage inflicted on the afflicted creature by Physical- or Special-Category attactks deals ¼ of the inflicted damage on the attacking creature.",
           "regen": "When a creature with Regen concludes an Activation, they heal a Tick of HP.",
           "bleed": "When a creature with Bleed concludes an Activation, they lose a Tick of HP.",
-          "enraged": "A creature may only use Physical- or Special-Category moves while it is Enraged.",
+          "enraged": "A creature may only use Physical- or Special-Category moves while it is Enraged, and may not intercept attacks.",
           "charmed": "The afflicted creature believes the source of Infatuation is a dear friend or romantic interest. Afflicted creatures have a 50% chance of being unable to target the source of their infatuation with an attack, and have -2 EVA Stages against attacks from the source of their infatuation.",
           "taunted": "The afflicted creature does 40% less damage to creatures other than the source of Taunted. The afflicted creature cannot use Status-category attacks for the duration of Taunted.",
           "grapple": "The afflicted creature possesses -1 default ACC and EVA and may only take Actions with the [Grapple] trait. Creatures that are not in control of a Grapple are also Bound. A creature in control of the Grapple can take a Free Action on their turn to end their participation in Grapple. The creature in control of the Grapple is treated as having the non-in-control creature(s) as being Mounted on itself.<br>If an afflicted creature is the only participant of a Grapple, they lose this Affliction. Hostile actions made whilst Grappled must target a participant of the Grapple.",

@@ -34,7 +34,7 @@
     "expiry": null,
     "expired": false
   },
-  "description": "<p>When the user receives a Damaging Attack, they gain @UUID[Compendium.ptr2e.core-effects-new.ZGwaMlzUwkSuCPyH]{+1 Attack Stage} for 5 activations.</p>",
+  "description": "<p>When the user receives a Damaging Attack, they gain @UUID[Compendium.ptr2e.core-effects-new.ZGwaMlzUwkSuCPyH]{+1 Attack Stage} for 5 activations. While under the effects of Frenzy, the user may not voluntarily intercept attacks.</p>",
   "origin": null,
   "tint": "#ffffff",
   "transfer": true,
