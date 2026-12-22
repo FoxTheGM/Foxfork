@@ -24,7 +24,7 @@
             "key": "damaging-attack-damage-percentile",
             "value": -20,
             "predicate": [
-              "effect:affliction:enraged"
+              {"or":["effect:affliction:enraged","effect:frenzy"]}
             ],
             "label": "Stubbornly Ordinary",
             "ignored": false,
