@@ -18,7 +18,7 @@
       {
         "name": "Boiling Blood",
         "slug": "boiling-blood",
-        "description": "<p>While the user is @Affliction[enraged] due to the use of @UUID[Compendium.ptr2e.core-moves.Item.6OK8vhZYljL4X7cd]{Rage}, they gain +1 SPATK for 5 Activations when hit by a Physical- or Special-Category Attack.</p>",
+        "description": "<p>While the user is in @UUID[Compendium.ptr2e.core-effects-new.ziDJjN1fib2us61j]{Frenzy}, they gain @UUID[Compendium.ptr2e.core-effects-new.1TqcwIUNl32wJCAa]{+1 Special Attack Stage} for 5 Activations when hit by a Damaging Attack.</p>",
         "traits": [],
         "type": "passive",
         "img": "systems/ptr2e/img/perk-icons/Occultism.svg",
@@ -40,10 +40,10 @@
       }
     ],
     "slug": "boiling-blood",
-    "description": "<p>While the user is @Affliction[enraged] due to the use of @UUID[Compendium.ptr2e.core-moves.Item.6OK8vhZYljL4X7cd], they gain both +1 ATK and +1 SPA Stage for 5 Activations when hit by a Physical- or Special-Category Attack. This overrides the regular effect of Rage & Brain Fog.</p>",
+    "description": "<p>While the user is in @UUID[Compendium.ptr2e.core-effects-new.ziDJjN1fib2us61j]{Frenzy}, they gain @UUID[Compendium.ptr2e.core-effects-new.1TqcwIUNl32wJCAa]{+1 Special Attack Stage} for 5 Activations when hit by a Damaging Attack.</p>",
     "traits": [],
     "prerequisites": [
-      "item:perk:brain-fog"
+      "trait:berserker"
     ],
     "autoUnlock": [],
     "cost": 3,
@@ -81,7 +81,69 @@
     "mode": null
   },
   "img": "systems/ptr2e/img/perk-icons/Occultism.svg",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Boiling Blood",
+      "type": "passive",
+      "_id": "17JO4H5nA7Kf4o9C",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "changes": [
+          {
+            "type": "roll-effect",
+            "value": "Compendium.ptr2e.core-effects-new.ActiveEffect.1TqcwIUNl32wJCAa",
+            "phase": "initial",
+            "predicate": [
+              "effect:frenzy"
+            ],
+            "chance": 100,
+            "isFixedChance": true,
+            "affects": "defensive",
+            "alterations": [],
+            "dontMerge": false,
+            "key": "damaging-attack",
+            "method": 2,
+            "ignored": false
+          }
+        ],
+        "slug": null,
+        "traits": [],
+        "removeAfterCombat": true,
+        "removeOnRecall": false,
+        "removeAfterAttacking": false,
+        "removeAfterAttacked": false,
+        "stacks": 0
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "ptr2e",
+        "systemVersion": "1.7.10",
+        "createdTime": 1797942826510,
+        "modifiedTime": 1797942852092,
+        "lastModifiedBy": "VGuCUKsxs9UY3xDR",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
   "flags": {},
   "_id": "u8KkKK1W7xJynkBa"
 }
