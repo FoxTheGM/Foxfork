@@ -1,5 +1,5 @@
 {
-  "name": "Sychronicity",
+  "name": "Synchronicity",
   "type": "ability",
   "img": "systems/ptr2e/img/svg/shadow_icon.svg",
   "system": {
@@ -10,7 +10,7 @@
           "aura",
           "shadow"
         ],
-        "name": "Sychronicity",
+        "name": "Synchronicity",
         "slug": "sychronicity",
         "type": "passive",
         "cost": {
@@ -31,7 +31,7 @@
       "aura",
       "shadow"
     ],
-    "slug": "sychronicity",
+    "slug": "synchronicity",
     "_migration": {
       "version": null,
       "previous": null
